@@ -1,5 +1,3 @@
-# Estateflow
-Full-stack real estate sales and property management system
 # EstateFlow
 
 A full-stack real estate management dashboard built to simplify how property developers manage customer visits, apartment bookings, payments and property availability.
